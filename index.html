@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in</title>
+    <style>
+    body{
+        background-color: #9752cc;
+    }
+    Button {
+	box-shadow:inset 3px 5px 38px -7px #efdcfb;
+	background:linear-gradient(to bottom, #a96bdc 5%, #bc80ea 100%);
+	background-color:#dfbdfa;
+	border-radius:23px;
+    border: none;
+    outline: none;
+	display:inline-block;
+	cursor:pointer;
+	color:#ffffff;
+	font-family:Arial;
+	font-size:15px;
+	font-weight:bold;
+	padding:12px 33px;
+	text-decoration:none;
+	text-shadow:0px 1px 0px #9752cc;
+}
+Button:hover {
+	background:linear-gradient(to bottom, #bc80ea 5%, #af7bda 100%);
+	background-color:#bc80ea;
+}
+Button:active {
+	position:relative;
+	top:1px;
+}
+h1{
+    text-align: center;
+    color: white;
+}
+.form{
+    background-color: #dfbdfa;
+    width: 50%;
+    padding: 40pt;
+    border-radius: 50pt;
+    text-align: center;
+  left: 20%;
+  position: absolute;
+}
+input{
+    outline: none;
+    border: none;
+ border-radius: 5pt;
+ color: #bc80ea;
+ padding: 5pt;
+}
+</style>
+</head>
+<body>
+    <h1>Sign in page</h1>
+<div class="form">
+    <label for="">Name: <input type="text" id="name"></label> <br><br>
+    <label for="">Father: <input type="text" id="father"></label> <br><br>
+    <label for="">Email: <input type="email" id="email"></label> <br><br>
+    <label for="">Password: <input type="password" id="pass"></label> <br><br>
+    <button onclick="sign()">Login</button> <br><br>
+</div>
+    <script src="ap.js"></script>
+</body>
+</html>
